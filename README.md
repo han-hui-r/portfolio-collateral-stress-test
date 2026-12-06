@@ -4,7 +4,7 @@
 
 **只調整借款分配，仍須償還 3,155 元。若同時將 45,361 元資產由 B 池移至 A 池，使 A 池占總資產的 54%，再重新分配借款，兩池在全部 15 組測試中都能維持在補繳線以下，無須外部還款。**
 
-[查看完整分析與程式碼（Jupyter Notebook）](./collateral-stress-test_final%20on%20github.ipynb)
+[請查看完整分析與程式碼（Jupyter Notebook）](./collateral-stress-test_final%20on%20github.ipynb)
 
 ## 三種方案需要還多少錢？
 
